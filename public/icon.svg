@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="qd-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0a0f" />
+      <stop offset="100%" stop-color="#130e1d" />
+    </linearGradient>
+    <linearGradient id="qd-border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#6d28d9" />
+    </linearGradient>
+    <linearGradient id="qd-glyph" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d8b4fe" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+  </defs>
+  <rect x="34" y="34" width="444" height="444" rx="100" fill="url(#qd-bg)" stroke="url(#qd-border)" stroke-width="14" />
+  <g fill="none" stroke="url(#qd-glyph)" stroke-width="36" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="106" y="170" width="124" height="172" rx="56" />
+    <line x1="186" y1="294" x2="248" y2="368" />
+    <path d="M 294 170 L 310 170 A 94 86 0 0 1 310 342 L 294 342 Z" />
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Quick Draw",
+  "description": "Schnelle Desktop- & Web-Bildbearbeitung im Paint.NET-Stil mit Ebenen, 3D-Verformung, Filtern, Radial-Menü und konfigurierbarem Studio-Theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
