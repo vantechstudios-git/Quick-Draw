@@ -256,6 +256,7 @@ export const TitleBar: React.FC<TitleBarProps> = ({
       {/* Discord-Style Frameless Titlebar */}
       <div
         onDoubleClick={handleDoubleClickTitlebar}
+        data-tauri-drag-region
         className={`qd-drag-region qd-titlebar-surface flex items-center justify-between px-2.5 ${
           appearance.compactMode ? 'h-9' : 'h-10'
         }`}
