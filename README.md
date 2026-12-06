@@ -4,6 +4,8 @@ Eine Bildbearbeitungs- und Textur-App für Desktop und Browser. Gedacht als schn
 
 Läuft wahlweise im Browser, als Electron-App oder als schlanker Tauri-v2-Build unter Windows.
 
+![Projekt-Screenshot](screenshot.png)
+
 ---
 
 ## Was drin ist
